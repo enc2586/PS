@@ -492,7 +492,10 @@ INVALID_FS = r"[\\/:*?\"<>|]"
 
 # C++ 문제 템플릿
 CPP_TEMPLATE = """// BOJ {id} - {name}
-#include <bits/stdc++.h>
+#include <iostream>
+#include <algorithm>
+#include <vector>
+#include <string>
 #define endl "\\n"
 
 using namespace std;

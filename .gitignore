@@ -1,2 +1,9 @@
 # for boj.py
 bojconfig.json
+
+# CMake
+CMakeLists.txt
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
